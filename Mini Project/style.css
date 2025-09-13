@@ -1,0 +1,195 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #000;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  color: black;
+}
+
+/* Home */
+.home {
+  padding: 50px;
+}
+
+.home h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Biodata */
+.biodata {
+  padding: 40px;
+}
+
+.biodata p {
+  margin-bottom: 8px;
+}
+
+/* Visi Misi */
+.visi-misi {
+  padding: 40px;
+}
+
+.visi-misi ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+/* Headquarter */
+.headquarter {
+  padding: 40px;
+}
+
+.hq-container {
+  display: flex;
+  gap: 60px;
+}
+
+.hq {
+  text-align: center;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid black;
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+/* Message */
+.message {
+  padding: 40px;
+}
+
+.form-container {
+  display: flex;
+  gap: 50px;
+}
+
+form {
+  flex: 1;
+}
+
+/* Atur tiap baris form */
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Label rata kiri */
+.form-group label {
+  width: 120px;
+  font-weight: normal;
+}
+
+/* Input text, date, textarea */
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #888;
+  border-radius: 3px;
+}
+
+/* Textarea */
+.form-group textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Radio button group */
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px; /* jarak antara bulatan dan teks */
+  font-weight: normal;
+}
+
+/* Tombol submit */
+form button {
+  width: 100%;
+  padding: 8px;
+  background: #e0e0e0;
+  border: 1px solid #888;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #d6d6d6;
+}
+
+/* Kotak output */
+.output {
+  flex: 1;
+  border: 1px solid black;
+  padding: 15px;
+}
+
+/* Project */
+.project {
+  padding: 40px;
+}
+
+.project h2 {
+  margin-bottom: 20px;
+}
+
+.hq-container {
+  display: flex;
+  gap: 60px;
+}
+
+.hq {
+  text-align: center;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid black;
+  margin: auto;
+  margin-bottom: 10px;
+}

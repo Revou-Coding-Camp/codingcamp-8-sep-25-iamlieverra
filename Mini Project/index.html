@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="Foto.jpg" alt="Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#biodata">Biodata</a></li>
+        <li><a href="#visi-misi">Visi & Misi</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+  <h1>Hi, Welcome To My Website</h1>
+  <p>
+    Perkenalkan, saya Lie Verra, mahasiswa Universitas 17 Agustus 1945 Jakarta 
+    dari Program Studi Informatika. Saya memiliki minat besar dalam dunia teknologi 
+    dan pengembangan perangkat lunak. Tujuan saya adalah menjadi seorang 
+    Full Stack Developer yang mampu membangun aplikasi secara menyeluruh, 
+    mulai dari tampilan antarmuka pengguna (front-end) hingga sistem pendukung 
+    di balik layar (back-end).
+  </p>
+  </section>
+
+  <!-- Visi Misi Section -->
+  <section id="visi-misi" class="visi-misi">
+    <h2>Visi</h2>
+    <p>Menjadi profesional di bidang teknologi informasi dengan keahlian sebagai Full Stack Developer yang mampu memberikan solusi inovatif dan bermanfaat.</p>
+
+    <h2>Misi</h2>
+    <ul>
+      <li>Menguasai teknologi front-end dan back-end secara mendalam.</li>
+      <li>Membangun aplikasi yang bermanfaat, inovatif, dan user-friendly.</li>
+      <li>Terus belajar mengikuti perkembangan teknologi terbaru.</li>
+      <li>Mengembangkan kemampuan kolaborasi dalam tim IT.</li>
+    </ul>
+
+    <h2>Tujuan</h2>
+    <p>Mewujudkan karir sebagai Full Stack Developer, berkontribusi pada industri teknologi, serta menciptakan karya yang berguna bagi masyarakat luas.</p>
+  </section>
+
+<!-- Message Section -->
+<section id="message" class="message">
+  <h2>Message Us</h2>
+  <div class="form-container">
+    <form id="messageForm">
+      <div class="form-group">
+        <label for="nama">Nama :</label>
+        <input type="text" id="nama" placeholder="Nama" required>
+      </div>
+
+      <div class="form-group">
+        <label for="tanggal">Tanggal Lahir :</label>
+        <input type="date" id="tanggal" required>
+      </div>
+
+      <div class="form-group">
+        <label>Jenis Kelamin :</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki</label>
+          <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="pesan">Pesan :</label>
+        <textarea id="pesan" placeholder="Pesan" required></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="output">
+      <p><b>Current time :</b> <span id="currentTime"></span></p>
+      <p><b>Nama :</b> <span id="outNama"></span></p>
+      <p><b>Tanggal Lahir :</b> <span id="outTanggal"></span></p>
+      <p><b>Jenis Kelamin :</b> <span id="outGender"></span></p>
+      <p><b>Pesan :</b> <span id="outPesan"></span></p>
+    </div>
+  </div>
+</section>
